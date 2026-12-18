@@ -1,20 +1,9 @@
+# Why Not Vishal
 
-Folder structure
+Personal site of Vishal Sharma: one hand-written page, `index.html`, with no build step.
 
-whynotvishal/
-├── content/                # All your markdown articles go here
-│   ├── music/              # Posts related to music
-│   ├── travel/             # Posts related to travel
-│   ├── data-science/       # Data science-related posts
-│   └── personal/           # Personal life-related posts
-├── output/                 # Pelican will generate your static site here
-├── theme/                  # Custom themes for the website (if needed)
-├── static/                 # Static assets like images, audio, videos, etc.
-│   ├── images/             # Store images for posts and the site
-│   ├── music/              # Audio files or links for music content
-│   ├── videos/             # Videos or links to YouTube videos
-├── drafts/                 # Unpublished or draft content
-├── venv/                   # Your virtual environment (if using standard Python)
-├── pelicanconf.py          # Pelican configuration file for local development
-├── publishconf.py          # Pelican configuration file for production
-└── README.md               # Project documentation
+- Edit `index.html` and push. There is nothing to install or build.
+- GitHub Pages serves this repo at https://vishalsharmadatascience.github.io/whynotvishal/
+- `.nojekyll` tells Pages to serve the files as they are.
+
+The old Pelican blog (placeholder posts only) was removed in this version. It is still in the git history on `main` and `gh-pages` if it's ever needed.
