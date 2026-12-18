@@ -1,310 +1,150 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-        <meta charset="utf-8" />
-        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-        <meta name="generator" content="Pelican" />
-        <title>Why Not, Vishal</title>
-        <link rel="stylesheet" href="https://vishalsharmadatascience.github.io/whynotvishal/theme/css/main.css" />
-        <link href="https://vishalsharmadatascience.github.io/whynotvishal/feeds/all.atom.xml" type="application/atom+xml" rel="alternate" title="Why Not, Vishal Atom Feed" />
-        <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css" rel="stylesheet">
-
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vishal Sharma</title>
+<meta name="claude:search" content="A one-page personal portfolio for an AI engineer and data scientist who is also a Hindustani classical musician. It lists the kinds of generative and agentic AI systems he builds, his earlier data science work, his music releases and where to find him. Plain black-on-white typographic layout with one line drawing of an agent system, like an architect's monograph.">
+<meta name="description" content="Vishal Sharma builds generative and agentic AI systems, and sings Hindustani classical music.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#1a1a19);--ink:light-dark(#111,#ecebe6);--mute:light-dark(#5c5c58,#a7a6a0);--plane:light-dark(#d8d8d4,#2a2a28);--line:light-dark(#111,#ecebe6);--hi:#ffe600}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 "Hanken Grotesk",system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip}
+a{color:inherit;text-decoration-thickness:1px;text-underline-offset:3px}
+a:hover{text-decoration-thickness:2px}
+a:focus-visible{outline:2px solid var(--ink);outline-offset:3px}
+.wrap{max-width:1240px;margin:0 auto;padding:0 clamp(16px,5vw,64px)}
+header{padding:28px 0 0}
+header .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;font-size:15px}
+header nav{display:flex;gap:20px;flex-wrap:wrap}
+.hero{padding:clamp(48px,9vw,110px) 0 clamp(40px,7vw,80px)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(32px,5vw,72px);align-items:end}
+h1{font-weight:500;font-size:clamp(34px,5vw,52px);line-height:1.05;margin:0 0 20px;letter-spacing:-.01em}
+.lede{font-size:clamp(18px,1.6vw,21px);max-width:34ch;margin:0}
+.lede mark{background:var(--hi);color:#111;padding:0 .15em}
+.fig{background:var(--plane);padding:clamp(16px,3vw,32px)}
+.fig svg{display:block;width:100%;height:auto}
+.fig figcaption{font-size:14px;color:var(--mute);margin-top:12px}
+svg text{font-family:"Hanken Grotesk",system-ui,sans-serif;fill:var(--ink)}
+svg .box{fill:var(--bg);stroke:var(--line);stroke-width:1.5}
+svg .hl{fill:var(--hi);stroke:#111;stroke-width:1.5}
+svg .hl+text,svg text.on-hl{fill:#111}
+svg .ln{stroke:var(--line);stroke-width:1.5;fill:none}
+svg .sm{font-size:13px;fill:var(--mute)}
+section{padding:clamp(40px,7vw,80px) 0;border-top:1px solid var(--plane)}
+section .wrap{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,8fr);gap:clamp(20px,4vw,64px)}
+h2{font-weight:500;font-size:clamp(22px,2.4vw,28px);line-height:1.15;margin:0}
+.list{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:36px 48px;margin:0;padding:0;list-style:none}
+.list h3{font-weight:600;font-size:17px;margin:0 0 6px}
+.list p{margin:0;color:var(--mute);max-width:60ch}
+.rows{margin:0;padding:0;list-style:none}
+.rows li{display:grid;grid-template-columns:minmax(0,10em) minmax(0,1fr);gap:8px 24px;padding:14px 0;border-bottom:1px solid var(--plane)}
+.rows li:first-child{padding-top:0}
+.rows span{color:var(--mute)}
+.music{background:var(--ink);color:var(--bg);border:0}
+.music .rows li{border-color:color-mix(in srgb,var(--bg) 22%,transparent)}
+.music .rows span,.music p{color:color-mix(in srgb,var(--bg) 70%,var(--ink))}
+.music p{margin:0 0 24px;max-width:60ch}
+.music a:focus-visible{outline-color:var(--bg)}
+footer{padding:40px 0 56px;font-size:15px;color:var(--mute)}
+footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+footer nav{display:flex;gap:20px;flex-wrap:wrap}
+@media(max-width:820px){.hero .wrap,section .wrap{grid-template-columns:minmax(0,1fr)}.rows li{grid-template-columns:minmax(0,1fr)}}
+</style>
 </head>
+<body>
+<header>
+  <div class="wrap">
+    <strong>Vishal Sharma</strong>
+    <nav aria-label="Sections"><a href="#work">Work</a><a href="#earlier">Earlier</a><a href="#music">Music</a><a href="#elsewhere">Elsewhere</a></nav>
+  </div>
+</header>
 
-<body id="index" class="home">
-        <header id="banner" class="body">
-                <h1><a href="https://vishalsharmadatascience.github.io/whynotvishal/">Why Not, Vishal <strong>Music, AI/Data Science, Travel, and More</strong></a></h1>
-                <nav><ul>
-                    <li><a href="https://vishalsharmadatascience.github.io/whynotvishal/index.html">Home</a></li>
-                    <li><a href="https://vishalsharmadatascience.github.io/whynotvishal/category/music.html">Music</a></li>
-                    <li><a href="https://vishalsharmadatascience.github.io/whynotvishal/category/travel.html">Travel</a></li>
-                    <li><a href="https://vishalsharmadatascience.github.io/whynotvishal/category/data-science.html">Data Science</a></li>
-                    <li><a href="https://vishalsharmadatascience.github.io/whynotvishal/category/personal.html">Personal</a></li>
-                    <li><a href="https://vishalsharmadatascience.github.io/whynotvishal/pages/about.html">About</a></li>
-                    <li><a href="https://vishalsharmadatascience.github.io/whynotvishal/pages/contact.html">Contact</a></li>
-                </ul></nav>
-        </header><!-- /#banner -->
+<main>
+<div class="hero">
+  <div class="wrap">
+    <div>
+      <h1>Vishal Sharma</h1>
+      <p class="lede">I build <mark>generative and agentic AI</mark> that business teams actually use, and I sing Hindustani classical music. Data scientist for nine years, based in Jaipur.</p>
+    </div>
+    <figure class="fig" style="margin:0">
+      <svg viewBox="0 0 640 330" role="img" aria-labelledby="figt">
+        <title id="figt">A question goes to a director agent, which routes it to one of three specialist agents, each reading its own sources.</title>
+        <rect class="box" x="16" y="140" width="128" height="50"/>
+        <text x="80" y="170" text-anchor="middle" font-size="15">A question</text>
+        <path class="ln" d="M144 165H208"/><path class="ln" d="M200 159l8 6-8 6"/>
+        <rect class="hl" x="208" y="132" width="150" height="66"/>
+        <text class="on-hl" x="283" y="162" text-anchor="middle" font-size="15" font-weight="600">Director agent</text>
+        <text class="on-hl" x="283" y="182" text-anchor="middle" font-size="13">routes and grounds</text>
+        <path class="ln" d="M358 165H390V55H420M390 165H420M390 165V275H420"/>
+        <path class="ln" d="M412 49l8 6-8 6M412 159l8 6-8 6M412 269l8 6-8 6"/>
+        <rect class="box" x="420" y="30" width="204" height="50"/>
+        <text x="434" y="52" font-size="15">Capability agent</text>
+        <text class="sm" x="434" y="70">knowledge tabs</text>
+        <rect class="box" x="420" y="140" width="204" height="50"/>
+        <text x="434" y="162" font-size="15">Software agent</text>
+        <text class="sm" x="434" y="180">third-party catalogue</text>
+        <rect class="box" x="420" y="250" width="204" height="50"/>
+        <text x="434" y="272" font-size="15">Credit agent</text>
+        <text class="sm" x="434" y="290">accounts and reports</text>
+      </svg>
+      <figcaption>The shape of a system I run in production: one agent decides, specialists answer from their own sources.</figcaption>
+    </figure>
+  </div>
+</div>
 
-            <aside id="featured" class="body">
-                <article>
-                    <h1 class="entry-title"><a href="https://vishalsharmadatascience.github.io/whynotvishal/my-first-Ai.html">My First AI Post</a></h1>
-<footer class="post-info">
-        <abbr class="published" title="2024-12-09T00:00:00+05:30">
-                Published: Mon 09 December 2024
-        </abbr>
+<section id="work">
+  <div class="wrap">
+    <h2>What I build</h2>
+    <ul class="list">
+      <li><h3>LLM agents in production</h3><p>A chat agent that answers sales teams' capability and compliance questions from a large internal knowledge base, with grounding checks so it says only what the sources say.</p></li>
+      <li><h3>Multi-agent systems</h3><p>A director agent that reads each question and hands it to the right specialist agent, built in Python on Azure and running in production since mid-2026.</p></li>
+      <li><h3>Agents for analysts</h3><p>An agentic tool that drafts credit analysis reports and scores for accounts, cutting hours of manual work per account.</p></li>
+      <li><h3>AI for sales</h3><p>Taking CRM agents past CRM data: connecting documents, call transcripts, databases and outside agents through MCP and A2A, and helping sales teams learn to use them.</p></li>
+      <li><h3>Analytics leaders rely on</h3><p>Engagement dashboards, pipeline metrics and root-cause analyses that sales and marketing leadership use in their reviews.</p></li>
+      <li><h3>Recommenders and NLP</h3><p>Deep-learning recommenders, sentence embeddings, vector search and text classification, taken from data collection through to deployed pipelines.</p></li>
+    </ul>
+  </div>
+</section>
 
-        <address class="vcard author">
-                By                         <a class="url fn" href="https://vishalsharmadatascience.github.io/whynotvishal/author/vishal-sharma.html">Vishal Sharma</a>
-        </address>
-<p>In <a href="https://vishalsharmadatascience.github.io/whynotvishal/category/data-science.html">Data-science</a>.</p>
-<p>tags: <a href="https://vishalsharmadatascience.github.io/whynotvishal/tag/music.html">music</a> <a href="https://vishalsharmadatascience.github.io/whynotvishal/tag/blog.html">blog</a> <a href="https://vishalsharmadatascience.github.io/whynotvishal/tag/release.html">release</a> </p>
-</footer><!-- /.post-info --><p>Welcome to my first blog post on Why Not Vishal!</p>                </article>
-            </aside><!-- /#featured -->
-                <section id="content" class="body">
-                    <h1>Other articles</h1>
-                    <hr />
-                    <ol id="posts-list" class="hfeed">
+<section id="earlier">
+  <div class="wrap">
+    <h2>Where I've worked</h2>
+    <ul class="rows">
+      <li><span>2024 – now</span><div><strong>eClerx</strong>. Senior data scientist and AI lead for an enterprise client's sales, credit and marketing teams.</div></li>
+      <li><span>2020 – 2024</span><div><strong>Demandbase</strong>. Built an ML account identification product and a deep-learning recommender for next technology purchase.</div></li>
+      <li><span>2019 – 2020</span><div><strong>G2</strong>. Built an NLP engine that matches free-text transactions to products.</div></li>
+      <li><span>2017 – 2019</span><div><strong>Virtusa</strong>. Built a tool that predicts which parts of a system a change will affect, used across dozens of teams.</div></li>
+      <li><span>2013 – 2017</span><div><strong>IIT Roorkee</strong>. B.Tech in Biotechnology.</div></li>
+    </ul>
+  </div>
+</section>
 
-            <li><article class="hentry">
-                <header>
-                    <h1><a href="https://vishalsharmadatascience.github.io/whynotvishal/my-first-birth.html" rel="bookmark"
-                           title="Permalink to My First biography">My First biography</a></h1>
-                </header>
+<section id="music" class="music">
+  <div class="wrap">
+    <h2>Music</h2>
+    <div>
+      <p>I'm a Hindustani classical vocalist, composer and lyricist, and I play several instruments. My original music and poetry live on <a href="https://turiyanahat.in">turiyanahat.in</a>.</p>
+      <ul class="rows">
+        <li><span>Single</span><a href="https://open.spotify.com/track/2CfWGWWVeLrmGEPCSGW2m5">Udna Kyun Na Chahun</a></li>
+        <li><span>Single</span><a href="https://open.spotify.com/track/2LsVvf5pwMq3DkyEzMOVXX">Mann Baawre</a></li>
+        <li><span>Single</span><a href="https://open.spotify.com/track/0dwQF1AOpDMVltfT7yhd6Y">Dhun, Echoes of Tuco</a></li>
+        <li><span>Everything</span><div><a href="https://open.spotify.com/artist/6shHNESKziBepIXHJHSHPD">Spotify</a> · <a href="https://www.youtube.com/@VishalSharmaOfficialMusic">YouTube</a></div></li>
+      </ul>
+    </div>
+  </div>
+</section>
+</main>
 
-                <div class="entry-content">
-<footer class="post-info">
-        <abbr class="published" title="2024-12-09T00:00:00+05:30">
-                Published: Mon 09 December 2024
-        </abbr>
-
-        <address class="vcard author">
-                By                         <a class="url fn" href="https://vishalsharmadatascience.github.io/whynotvishal/author/vishal-sharma.html">Vishal Sharma</a>
-        </address>
-<p>In <a href="https://vishalsharmadatascience.github.io/whynotvishal/category/personal.html">Personal</a>.</p>
-<p>tags: <a href="https://vishalsharmadatascience.github.io/whynotvishal/tag/biography.html">biography</a> <a href="https://vishalsharmadatascience.github.io/whynotvishal/tag/blog.html">blog</a> <a href="https://vishalsharmadatascience.github.io/whynotvishal/tag/release.html">release</a> </p>
-</footer><!-- /.post-info -->                <p>Welcome to my first blog post on Why Not Vishal!</p>
-                <a class="readmore" href="https://vishalsharmadatascience.github.io/whynotvishal/my-first-birth.html">read more</a>
-                </div><!-- /.entry-content -->
-            </article></li>
-
-            <li><article class="hentry">
-                <header>
-                    <h1><a href="https://vishalsharmadatascience.github.io/whynotvishal/my-first-travel-post.html" rel="bookmark"
-                           title="Permalink to My First Travel Post">My First Travel Post</a></h1>
-                </header>
-
-                <div class="entry-content">
-<footer class="post-info">
-        <abbr class="published" title="2024-09-10T00:00:00+05:30">
-                Published: Tue 10 September 2024
-        </abbr>
-
-        <address class="vcard author">
-                By                         <a class="url fn" href="https://vishalsharmadatascience.github.io/whynotvishal/author/vishal-sharma.html">Vishal Sharma</a>
-        </address>
-<p>In <a href="https://vishalsharmadatascience.github.io/whynotvishal/category/travel.html">Travel</a>.</p>
-<p>tags: <a href="https://vishalsharmadatascience.github.io/whynotvishal/tag/travel.html">travel</a> <a href="https://vishalsharmadatascience.github.io/whynotvishal/tag/blog.html">blog</a> </p>
-</footer><!-- /.post-info -->                <p>This is a post about my latest travel experiences.</p>
-                <a class="readmore" href="https://vishalsharmadatascience.github.io/whynotvishal/my-first-travel-post.html">read more</a>
-                </div><!-- /.entry-content -->
-            </article></li>
-
-            <li><article class="hentry">
-                <header>
-                    <h1><a href="https://vishalsharmadatascience.github.io/whynotvishal/my-second-music-post.html" rel="bookmark"
-                           title="Permalink to My Second Music Post">My Second Music Post</a></h1>
-                </header>
-
-                <div class="entry-content">
-<footer class="post-info">
-        <abbr class="published" title="2024-09-10T00:00:00+05:30">
-                Published: Tue 10 September 2024
-        </abbr>
-
-        <address class="vcard author">
-                By                         <a class="url fn" href="https://vishalsharmadatascience.github.io/whynotvishal/author/vishal-sharma.html">Vishal Sharma</a>
-        </address>
-<p>In <a href="https://vishalsharmadatascience.github.io/whynotvishal/category/music.html">Music</a>.</p>
-<p>tags: <a href="https://vishalsharmadatascience.github.io/whynotvishal/tag/blog.html">blog</a> <a href="https://vishalsharmadatascience.github.io/whynotvishal/tag/music.html">music</a> </p>
-</footer><!-- /.post-info -->                <p>This is my second music post!</p>
-                <a class="readmore" href="https://vishalsharmadatascience.github.io/whynotvishal/my-second-music-post.html">read more</a>
-                </div><!-- /.entry-content -->
-            </article></li>
-
-            <li><article class="hentry">
-                <header>
-                    <h1><a href="https://vishalsharmadatascience.github.io/whynotvishal/my-first-post.html" rel="bookmark"
-                           title="Permalink to My First Post">My First Post</a></h1>
-                </header>
-
-                <div class="entry-content">
-<footer class="post-info">
-        <abbr class="published" title="2024-09-09T00:00:00+05:30">
-                Published: Mon 09 September 2024
-        </abbr>
-
-        <address class="vcard author">
-                By                         <a class="url fn" href="https://vishalsharmadatascience.github.io/whynotvishal/author/vishal-sharma.html">Vishal Sharma</a>
-        </address>
-<p>In <a href="https://vishalsharmadatascience.github.io/whynotvishal/category/music.html">Music</a>.</p>
-<p>tags: <a href="https://vishalsharmadatascience.github.io/whynotvishal/tag/music.html">music</a> <a href="https://vishalsharmadatascience.github.io/whynotvishal/tag/blog.html">blog</a> <a href="https://vishalsharmadatascience.github.io/whynotvishal/tag/release.html">release</a> </p>
-</footer><!-- /.post-info -->                <p>Welcome to my first blog post on Why Not Vishal!
-<img alt="Graduated boy" src="../../static/images/22625946.jpeg"></p>
-                <a class="readmore" href="https://vishalsharmadatascience.github.io/whynotvishal/my-first-post.html">read more</a>
-                </div><!-- /.entry-content -->
-            </article></li>
-                </ol><!-- /#posts-list -->
-                </section><!-- /#content -->
-        <!--
-        <section id="extras" class="body">
-                <div class="blogroll">
-                        <h2>links</h2>
-                        <ul>
-                            <li><a href="https://open.spotify.com/track/2CfWGWWVeLrmGEPCSGW2m5?si=811dd8006f0f4541">Udna kyu na chahun</a></li>
-                            <li><a href="https://open.spotify.com/track/0dwQF1AOpDMVltfT7yhd6Y?si=4e176666e0b84f82">Dhun-Echoes of Tuco</a></li>
-                            <li><a href="https://open.spotify.com/track/2LsVvf5pwMq3DkyEzMOVXX?si=7dd0886a06d3417b">Mann Baawre</a></li>
-                        </ul>
-                </div><!-- /.blogroll
-                <div class="social">
-                        <h2>social</h2>
-                        <ul>
-                            <li><a href="https://vishalsharmadatascience.github.io/whynotvishal/feeds/all.atom.xml" type="application/atom+xml" rel="alternate">atom feed</a></li>
-
-                            <li><a href="https://github.com/VishalSharmaDataScience">GitHub</a></li>
-                            <li><a href="https://www.linkedin.com/in/vishalsharma2204/">LinkedIn</a></li>
-                            <li><a href="https://www.instagram.com/iamvishalssharma">Instagram</a></li>
-                            <li><a href="https://www.youtube.com/@VishalSharmaOfficialMusic">YouTube</a></li>
-                            <li><a href="https://open.spotify.com/artist/6shHNESKziBepIXHJHSHPD">Spotify</a></li>
-                        </ul>
-                </div><!-- /.social 
-        </section><!-- /#extras -->
-
-    <!-- Comments List -->
-    <section id="comments-list">
-        <h2>Comments</h2>
-        <div id="comment-items">
-            <!-- Comments will load here dynamically -->
-        </div>
-    </section>
-    
-    <!-- Add Comment Form -->
-    <section id="add-comment">
-        <h2>Add a Comment</h2>
-        <form id="comment-form">
-            <input type="text" id="comment-name" name="name" placeholder="Your Name" required>
-            <textarea id="comment-text" name="comment" placeholder="Your Comment" required></textarea>
-            <button type="submit">Submit</button>
-        </form>
-    </section>
-
-    <script>
-        document.addEventListener("DOMContentLoaded", function () {
-            const commentForm = document.getElementById("comment-form");
-            const commentList = document.getElementById("comment-items");
-
-            // Backend URL
-            const backendUrl = "http://127.0.0.1:8000";
-
-            // Fetch and display comments
-            function fetchComments() {
-                fetch(`${backendUrl}/api/comments/`)
-                    .then(response => response.json())
-                    .then(data => {
-                        commentList.innerHTML = ""; // Clear existing comments
-                        data.forEach(comment => {
-                            const commentDiv = document.createElement("div");
-                            commentDiv.innerHTML = `<strong>${comment.author}</strong>: ${comment.body}`;
-                            commentList.appendChild(commentDiv);
-                        });
-                    })
-                    .catch(error => {
-                        console.error("Error fetching comments:", error);
-                    });
-            }
-
-            // Handle comment submission
-            commentForm.addEventListener("submit", function (e) {
-                e.preventDefault();
-                const name = document.getElementById("comment-name").value;
-                const text = document.getElementById("comment-text").value;
-
-                fetch(`${backendUrl}/api/add-comment/`, {
-                    method: "POST",
-                    headers: {
-                        "Content-Type": "application/json",
-                    },
-                    body: JSON.stringify({
-                        author: name,
-                        body: text,
-                    }),
-                })
-                    .then(response => response.json())
-                    .then(() => {
-                        fetchComments(); // Refresh comments
-                        commentForm.reset(); // Clear the form
-                    })
-                    .catch(error => {
-                        console.error("Error adding comment:", error);
-                    });
-            });
-
-            // Initial fetch of comments
-            fetchComments();
-        });
-    </script>
-
-        <section id="newsletter-signup" style="margin-top: 30px;">
-
-        <form id="newsletter-form">
-            <label for="email">Subscribe to our Newsletter:</label>
-            <input type="email" id="email" name="email" placeholder="Enter your email" required>
-            <button type="submit">Subscribe</button>
-        </form>
-
-        <div id="newsletter-message"></div>
-        
-        <script>
-            document.getElementById('newsletter-form').addEventListener('submit', function(e) {
-                    e.preventDefault();
-                    const email = document.getElementById('email').value;
-
-                    fetch('http://127.0.0.1:8000/api/newsletter-signup/', {
-                        method: 'POST',
-                        headers: {
-                            'Content-Type': 'application/json',
-                        },
-                        body: JSON.stringify({ email }),
-                    })
-                    .then(response => {
-                        console.log("Response status:", response.status);
-                        return response.json();
-                    })
-                    .then(data => {
-                        console.log("Response data:", data);
-                        document.getElementById('newsletter-message').innerText = data.message || data.error;
-                    })
-                    .catch(error => {
-                        console.error("Error:", error);
-                        document.getElementById('newsletter-message').innerText = "An error occurred. Please try again.";
-                    });
-                });
-        </script>
-        </section>
-
-        <footer id="contentinfo" class="body">
-                <p>&copy; 2024 Why Not, Vishal. All Rights Reserved.</p>
-                <p>
-                    Contact me: <a href="mailto:vishalsharma2204@gmail.com">vishalsharma2204@gmail.com</a>
-                </p>
-                <p>
-                        <div id="social-follow" style="margin-top: 20px;">
-                                <p style="margin-bottom: 10px; font-weight: bold;">Follow me:</p>
-                                <a href="https://www.instagram.com/iamvishalssharma" target="_blank" style="margin: 0 10px; text-decoration: none; color: #E4405F;">
-                                    <i class="fab fa-instagram" style="font-size: 30px;"></i>
-                                </a>
-                                <a href="https://www.linkedin.com/in/vishalsharma2204/" target="_blank" style="margin: 0 10px; text-decoration: none; color: #0077B5;">
-                                    <i class="fab fa-linkedin" style="font-size: 30px;"></i>
-                                </a>
-                                <a href="https://www.youtube.com/@VishalSharmaOfficialMusic" target="_blank" style="margin: 0 10px; text-decoration: none; color: #FF0000;">
-                                    <i class="fab fa-youtube" style="font-size: 30px;"></i>
-                                </a>
-                                <a href="https://open.spotify.com/artist/6shHNESKziBepIXHJHSHPD" target="_blank" style="margin: 0 10px; text-decoration: none; color: #1DB954;">
-                                    <i class="fab fa-spotify" style="font-size: 30px;"></i>
-                                </a>
-                        </a>
-                        <a href="https://github.com/VishalSharmaDataScience" target="_blank" style="margin: 0 10px; text-decoration: none; color: #333;">
-                            <i class="fab fa-github" style="font-size: 30px;"></i>
-                        </a>
-                            </div>
-
-                </p>
-                <blockquote class="footer-quote">
-                        <p style="font-size: 16px; font-style: italic;">
-                                "मैं अकेला ही चला था जानिब-ए-मंज़िल मगर,<br>
-                                लोग साथ आते गए और कारवाँ बनता गया।" - <strong>Majrooh Sultanpuri</strong>
-                            </p>
-                </blockquote>
-        </footer><!-- /#contentinfo -->
-
+<footer id="elsewhere">
+  <div class="wrap">
+    <span>Vishal Sharma, Jaipur</span>
+    <nav aria-label="Elsewhere"><a href="https://github.com/VishalSharmaDataScience">GitHub</a><a href="https://www.linkedin.com/in/vishalsharma2204/">LinkedIn</a><a href="https://www.instagram.com/iamvishalssharma">Instagram</a><a href="https://turiyanahat.in">turiyanahat.in</a></nav>
+  </div>
+</footer>
 </body>
 </html>
