@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Vishal Sharma</title>
-<meta name="claude:search" content="A one-page personal portfolio for an AI engineer and data scientist who is also a Hindustani classical musician. It shows his photo, an animated drawing of a multi-agent AI system, the kinds of AI he builds, a timeline of where he has worked, and a dark music section with an old Indian Ragamala painting, his song releases and a screenshot of his music website. Typographic, black on white with one yellow accent, like an architect's monograph.">
+<meta name="claude:search" content="A one-page personal portfolio for an AI engineer and data scientist who is also a Hindustani classical musician. It shows his photo, an animated drawing of a multi-agent AI system, case studies of his AI and analytics projects with large before-and-after impact figures, a timeline of where he has worked, and a dark music section with an old Indian Ragamala painting, his song releases and a screenshot of his music website. Typographic, black on white with one yellow accent, like an architect's monograph.">
 <meta name="description" content="Vishal Sharma builds generative and agentic AI systems, and sings Hindustani classical music.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -48,11 +48,23 @@ section{padding:clamp(48px,8vw,96px) 0}
 h2{font-weight:600;font-size:clamp(28px,3.4vw,44px);line-height:1.05;margin:0;letter-spacing:-.015em}
 .head p{margin:0;color:var(--mute);max-width:42ch}
 .work{border-top:1px solid var(--plane)}
-.list{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));margin:0;padding:0;list-style:none;border-top:2px solid var(--ink)}
-.list li{padding:24px 28px 28px 0;border-bottom:1px solid var(--plane)}
-.list b{display:inline-block;font-weight:600;font-size:14px;background:var(--plane);padding:2px 8px;margin-bottom:12px}
-.list h3{font-weight:600;font-size:20px;line-height:1.2;margin:0 0 8px}
-.list p{margin:0;color:var(--mute);max-width:52ch}
+.cases{display:grid;gap:0;border-top:2px solid var(--ink)}
+.case{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,7fr);gap:clamp(20px,4vw,56px);padding:clamp(28px,4vw,44px) 0;border-bottom:1px solid var(--plane)}
+.fig-big strong{display:block;font-size:clamp(40px,5.6vw,68px);line-height:1;font-weight:600;letter-spacing:-.03em}
+.fig-big span{display:block;color:var(--mute);margin-top:10px;max-width:26ch}
+.case:nth-child(1) .fig-big strong{background:var(--hi);color:#111;display:inline-block;padding:0 .1em}
+.case b,.now b{display:inline-block;font-weight:600;font-size:14px;background:var(--plane);padding:2px 8px;margin-bottom:12px}
+.case h3{font-weight:600;font-size:clamp(20px,2vw,24px);line-height:1.2;margin:0 0 8px}
+.case p{margin:0;color:var(--mute);max-width:56ch}
+.nums{display:flex;flex-wrap:wrap;gap:10px 28px;margin:18px 0 0;padding:0;list-style:none;font-size:15px}
+.nums strong{font-size:18px;margin-right:4px}
+.now{margin-top:36px;padding:24px;background:var(--plane)}
+.now b{background:var(--hi);color:#111}
+.now p{margin:0;max-width:70ch}
+.stats{display:flex;flex-wrap:wrap;gap:12px 32px;margin:28px 0 0;padding:20px 0 0;border-top:1px solid var(--plane);list-style:none}
+.stats strong{display:block;font-size:26px;font-weight:600;letter-spacing:-.02em;line-height:1.1}
+.stats span{font-size:14px;color:var(--mute)}
+@media(max-width:760px){.case{grid-template-columns:minmax(0,1fr)}}
 .path{background:var(--plane)}
 .bar{display:flex;gap:3px;margin:0 0 12px}
 .bar div{height:56px;background:var(--bg);display:flex;align-items:flex-end;padding:8px 10px;font-weight:600;font-size:15px;overflow:hidden;white-space:nowrap}
@@ -103,8 +115,9 @@ footer nav{display:flex;gap:20px;flex-wrap:wrap}
   <div class="wrap">
     <div>
       <div class="who"><img src="images/vishal.jpg" alt="Vishal Sharma" width="76" height="76"><span>AI engineer and singer<br>Jaipur, India</span></div>
-      <h1>I build AI that people actually use.</h1>
+      <h1>I build AI that moves business numbers.</h1>
       <p class="lede">Nine years in data science, now building <mark>generative and agentic AI</mark> for sales, credit and marketing teams. Off the clock, I sing Hindustani classical music.</p>
+      <ul class="stats"><li><strong>3.5×</strong><span>attach rate on a dashboard I built</span></li><li><strong>~3 hrs</strong><span>saved per credit report</span></li><li><strong>9 years</strong><span>in data science and ML</span></li></ul>
     </div>
     <figure class="fig">
       <svg id="agents" viewBox="0 0 640 330" role="img" aria-labelledby="figt">
@@ -135,15 +148,38 @@ footer nav{display:flex;gap:20px;flex-wrap:wrap}
 
 <section id="work" class="work">
   <div class="wrap">
-    <div class="head rise"><h2>What I build</h2><p>Mostly for enterprise sales, credit and marketing teams, from the first idea to the thing they open every morning.</p></div>
-    <ul class="list rise">
-      <li><b>In production</b><h3>LLM agents</h3><p>A chat agent that answers sales teams' capability and compliance questions from a large internal knowledge base, with grounding checks so it only says what the sources say.</p></li>
-      <li><b>In production</b><h3>Multi-agent systems</h3><p>A director agent that reads each question and hands it to the right specialist agent, built in Python on Azure.</p></li>
-      <li><b>In production</b><h3>Agents for analysts</h3><p>An agentic tool that drafts credit analysis reports and scores for accounts, cutting hours of manual work per account.</p></li>
-      <li><b>Now</b><h3>AI for sales</h3><p>Taking CRM agents past CRM data: connecting documents, call transcripts, databases and outside agents through MCP and A2A, and teaching sales teams to use them.</p></li>
-      <li><b>Ongoing</b><h3>Analytics leaders rely on</h3><p>Engagement dashboards, pipeline metrics and root-cause analyses that sales and marketing leadership use in their reviews.</p></li>
-      <li><b>Earlier</b><h3>Recommenders and NLP</h3><p>Deep-learning recommenders, sentence embeddings, vector search and text classification, from data collection to deployed pipelines.</p></li>
-    </ul>
+    <div class="head rise"><h2>Selected work and what it changed</h2><p>For an enterprise client's sales, credit and marketing leaders since Dec 2024, and for data products before that. Every project below is one I created.</p></div>
+    <div class="cases">
+      <article class="case rise">
+        <div class="fig-big"><strong>3.5×</strong><span>overall attach rate in 14 months</span></div>
+        <div><b>Analytics · Power BI</b><h3>Engagement dashboard for sales leadership</h3><p>Tracks attach rate, penetration and engagement by business unit, six levels deep, and by region, over CRM, volume and other enterprise data.</p>
+        <ul class="nums"><li><strong>3×+</strong> pipeline attach rate</li><li><strong>200+</strong> users</li><li><strong>~65%</strong> less refresh effort</li></ul></div>
+      </article>
+      <article class="case rise">
+        <div class="fig-big"><strong>~3 hrs</strong><span>saved per account analysed</span></div>
+        <div><b>Agentic AI</b><h3>Credit Risk AI</h3><p>An agentic tool that writes credit analysis reports and scores accounts to support leasing deals, with automated testing.</p>
+        <ul class="nums"><li><strong>+8–10%</strong> accuracy</li></ul></div>
+      </article>
+      <article class="case rise">
+        <div class="fig-big"><strong>1st</strong><span>production AI tool at the client</span></div>
+        <div><b>LLM agent · Multi-agent</b><h3>Capability chat agent for sales teams</h3><p>Answers capability and compliance questions by region and vendor, with grounding and context-window checks. A director agent now routes software questions to a specialist agent, in production since July 2026.</p>
+        <ul class="nums"><li><strong>12</strong> live knowledge areas</li><li><strong>Winning project</strong> of its quarter</li></ul></div>
+      </article>
+      <article class="case rise">
+        <div class="fig-big"><strong>Top</strong><span>project of its quarter</span></div>
+        <div><b>Root-cause analysis</b><h3>Compute attach-rate solution</h3><p>Found why compute attach rates were falling while the wider pipeline grew, and set the focus areas the sales team now works to lift penetration.</p></div>
+      </article>
+      <article class="case rise">
+        <div class="fig-big"><strong>3×</strong><span>accounts identified in one year, Demandbase</span></div>
+        <div><b>ML product · NLP</b><h3>Account identification and classification</h3><p>Web data, NLP features and ensemble models with quarterly retraining, used by paying clients for targeted marketing.</p>
+        <ul class="nums"><li><strong>60% → 90%</strong> F1 score</li><li><strong>9</strong> paying clients</li></ul></div>
+      </article>
+      <article class="case rise">
+        <div class="fig-big"><strong>54% → 88%</strong><span>top-12 recommendation accuracy, Demandbase</span></div>
+        <div><b>Deep learning</b><h3>Premium Intent recommender</h3><p>Predicts a company's next technology purchase with neural collaborative filtering over account and product embeddings, replacing popularity and market-basket baselines.</p></div>
+      </article>
+    </div>
+    <div class="now rise"><b>Now</b><p>Designing AI for sales that takes CRM agents past CRM data: SQL databases, SharePoint, call transcripts and Qlik, plus outside agents through MCP and A2A, and helping the sales team learn to use it.</p></div>
   </div>
 </section>
 
